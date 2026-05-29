@@ -1,0 +1,12 @@
+## Title: Craft Bag Monitor
+## Author: craft_bag_monitor
+## Version: 1.0.0
+## APIVersion: 101046 101047
+## AddOnVersion: 100
+## Description: Warns when craft bag material quantities fall below per-category thresholds.
+## DependsOn: LibAddonMenu-2.0>=36
+## SavedVariables: CraftBagMonitor_SavedVariables
+
+CraftBagMonitor.lua
+Categories.lua
+Settings.lua
